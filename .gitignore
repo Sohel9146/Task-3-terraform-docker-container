@@ -1,0 +1,10 @@
+# Terraform State
+*.tfstate
+*.tfstate.backup
+
+# Terraform working directory
+.terraform/
+
+
+
+
